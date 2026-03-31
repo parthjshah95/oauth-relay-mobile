@@ -1,0 +1,18 @@
+{
+  "name": "oauth-relay-mobile",
+  "version": "1.0.0",
+  "description": "Mobile-friendly OAuth callback relay for OpenClaw — accepts OAuth redirects and displays a copyable localhost:1 URL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["oauth", "relay", "mobile", "openclaw", "tailscale"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
